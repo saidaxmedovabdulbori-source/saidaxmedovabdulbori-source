@@ -3,7 +3,7 @@
 💻 Najot Ta'lim oʻquvchisiman
 🤖 Maktabda IT toʻgarakiga qatnashaman
 ⚽ Futbolni yaxshi koʻraman — mahalla-mahalla va FC Mobileda oʻynayman
-🏆 Behruz akamga futbolda doim yutaman 😎
+🏆 Behruz akami futbolda doim yutaman 😎
 🛠️ Bilganlarim
 scratch
 canva
