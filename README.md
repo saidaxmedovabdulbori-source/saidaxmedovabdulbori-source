@@ -1,21 +1,18 @@
-## Hi there 👋
-
-<!--
-**saidaxmedovabdulbori-source/saidaxmedovabdulbori-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...jbvivivivikbikvh
-fgds
-fds
-fbd
-fbd
-fb
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🙋‍♂️ Men haqimda
+🎓 Fargʻona shahridagi maktabda oʻqiyman
+💻 Najot Ta'lim oʻquvchisiman
+🤖 Maktabda IT toʻgarakiga qatnashaman
+⚽ Futbolni yaxshi koʻraman — mahalla-mahalla va FC Mobileda oʻynayman
+🏆 Behruz akamga futbolda doim yutaman 😎
+🛠️ Bilganlarim
+scratch
+canva
+python
+tinkercad
+🎯 Qiziqishlarim
+Dasturlash va IT texnologiyalari
+Robototexnika va elektronika (Tinkercad)
+Dizayn (Canva)
+Futbol ⚽
+📫 Men bilan bogʻlanish
+GitHub orqali xabar qoldiring!
